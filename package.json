@@ -37,7 +37,9 @@
     "android": "expo start --android",
     "ios": "expo start --ios",
     "web": "expo start --web",
-    "lint": "expo lint"
+    "lint": "expo lint",
+    "build": "eas build --platform android --profile android-apk --local",
+    "depcheck": "pnpm dlx depcheck --ignore-bin-package=false --ignores=\"@types/*,eslint*,prettier*,typescript,tailwindcss,babel-preset-expo\""
   },
   "private": true
 }
